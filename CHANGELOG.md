@@ -6,6 +6,8 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#38](https://github.com/buluma/ansible-role-netdata/pull/38) ([buluma](https://github.com/buluma))
+- Update CHANGELOG.md [\#37](https://github.com/buluma/ansible-role-netdata/pull/37) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#36](https://github.com/buluma/ansible-role-netdata/pull/36) ([buluma](https://github.com/buluma))
 - Update CHANGELOG.md [\#34](https://github.com/buluma/ansible-role-netdata/pull/34) ([github-actions[bot]](https://github.com/apps/github-actions))
 
